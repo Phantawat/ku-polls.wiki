@@ -4,9 +4,6 @@ Project name: KU Polls
 Author: Phantawat
 Date: 19 Aug 2024
 
-> This is an example Vision & Scope for KU Polls. 
-> You may use it, but you should carefully read and customize it.
-
 # KU Polls Vision and Scope
 
 Author:  James Brucker    
@@ -73,7 +70,7 @@ of a poll or survey.
 ## Additional Detail
 
 The opening and closing dates for each poll/survey question are optional.  
-A question is not visible to web visiters before the opening date,
+A question is not visible to web visitors before the opening date,
 and responding or modifying an existing response is not allowed after
 the closing date, but the poll/survey and results can be 
 viewed after the closing date.
@@ -89,7 +86,7 @@ Two such products are:
 
 ## Main Features
 
-1. Poll or survey questions have multiple choices where the respondant chooses one. Each poll question can have its own specific start and end date (the polling period). If not specified then a poll remains open indefinitely.
+1. Poll or survey questions have multiple choices where the respondent chooses one. Each poll question can have its own specific start and end date (the polling period). If not specified then a poll remains open indefinitely.
 2. Authenticated users can submit a response to any poll question during the polling period.
 3. A user can revisit a poll page to view his/her response, and can change it during the polling period.
 4. No responses or change to a response are allowed after a poll's end date.
