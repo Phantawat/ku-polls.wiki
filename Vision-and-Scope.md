@@ -1,10 +1,7 @@
 # KU Polls Vision and Scope
 
-# Vision Statement
-
-Project name: KU Polls
-Author: Phantawat
-Date: 19 Aug 2024
+Author: James Brucker
+Revised: 17-8-2024
 
 ## Background
 
