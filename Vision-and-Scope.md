@@ -8,37 +8,11 @@ Date: 19 Aug 2024
 
 ## Background
 
-KU staff and students often want to conduct polls or surveys
-within KU, or within an organization or group at KU.
-The polls or surveys provide input for making decisions,
-planning events, learning others' preferences, and feedback
-such an evalution form for an event.
+KU staff and students frequently need to conduct polls or surveys within the KU community or specific organizations and groups. These surveys gather valuable input for decision-making, event planning, understanding preferences, and collecting feedback, such as evaluating an event.
 
-The most common poll or survey questions are multiple choice, 
-where the respondant selects a choice from a list of choices.
-Other common formats are ratings such as 1 to 5, and short answer items.
+Common poll formats include multiple choice, rating scales (e.g., 1 to 5), and short answer questions. While there are existing online tools like Google Forms and SurveyMonkey, they come with limitations or unnecessary features.
 
-There are existing applications for this on the Internet,
-such as Google Forms and SurveyMonkey, but they
-have limitations or unwanted features. 
-
-Google Forms provides many different poll formats, such as multiple choice,
-check box, linear scale (1-5), short answer, date selection, and choice grids.
-Some limitations are that it cannot set opening and closing date/times for poll questions,
-the poll creator must carefully set options to ensure that each user can submit only 1 response
-and be able to edit a prior response, and no way to restrict who
-can submit an answer. 
-G-Suite customers can restrict responses to their organization,
-but no finer granularity.
-
-
-SurveyMonkey has even poll question types similar to Google Forms and better formatting,
-but it is a commercial product with limits on free forms, 
-including limit on the number of survey items and number of responses.
-The survey creator can limit the total number of responses,
-IP addresses of allow respondants, or create a password (one password
-used by everyone) to limit respondants, but no way to limit based
-on domain or individual identity. 
+Google Forms offers various poll formats but lacks functionality like setting specific opening and closing dates/times for polls and restricting responses to a single submission per user without careful configuration. SurveyMonkey provides more robust formatting and features but imposes limitations on free accounts and lacks fine-grained response control.
 
 ### Stakeholders and Their Interests
 
@@ -46,9 +20,8 @@ on domain or individual identity.
 |:------------|:--------------------------------------------------|
 | Event Organizer | Easy way to get custom user feedback on an event.    |
 | Student Groups  | Query members' preferences or opinions, see ongoing results.  |
-| Poll Respondant | Find and respond to a poll quickly, have my identity protected, see a summary of how others have responded. |
+| Poll Respondent | Find and respond to a poll quickly, have my identity protected, see a summary of how others have responded. |
 | Event Participant | See how everyone responds to a poll about the event. |
-
 
 ## Vision
 
