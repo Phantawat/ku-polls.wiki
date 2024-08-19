@@ -1,0 +1,3 @@
+For the KU community who want to conduct surveys and polls within the community, and who may wish to specify start/end dates for a survey or poll, our product is an easy to use web application that provides ability to submit a choice on poll items, and view or modify one's choice any time during a polling period.
+
+Our product provides a simple web interface for creating polls, responding to polls, and allows everyone to see the results of a poll or survey.
