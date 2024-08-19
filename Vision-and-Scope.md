@@ -1,13 +1,10 @@
+# KU Polls Vision and Scope
+
 # Vision Statement
 
 Project name: KU Polls
 Author: Phantawat
 Date: 19 Aug 2024
-
-# KU Polls Vision and Scope
-
-Author:  James Brucker    
-Revised: 17-8-2024
 
 ## Background
 
@@ -55,25 +52,14 @@ on domain or individual identity.
 
 ## Vision
 
-For the KU community
-who want to conduct surveys and polls within the community,
-and who may wish to specify start/end dates for a survey or poll,
-our product is an easy to use web application that 
-provides ability to submit a choice on poll items,
-and view or modify one's choice any time during a polling period.
+For the KU community members who wish to conduct targeted surveys and polls, our product, KU Polls, will be a user-friendly web application that facilitates easy poll creation, response collection, and result visualization. It will support the setting of optional start and end dates for each poll, allowing respondents to submit or modify their choices during the active polling period.
 
-Our product provides a simple web interface for creating polls,
-responding to polls, and allows everyone to see the results 
-of a poll or survey.
+Our platform will offer a simple and intuitive interface for both creating and participating in polls, with transparent access to poll results for all authorized users.
 
 
 ## Additional Detail
 
-The opening and closing dates for each poll/survey question are optional.  
-A question is not visible to web visitors before the opening date,
-and responding or modifying an existing response is not allowed after
-the closing date, but the poll/survey and results can be 
-viewed after the closing date.
+Each poll or survey question may have optional start and end dates. Polls will remain invisible before their start date, and responses will be locked after the end date, though the poll results can still be viewed.
 
 ## Alternative Solutions
 
@@ -86,29 +72,26 @@ Two such products are:
 
 ## Main Features
 
-1. Poll or survey questions have multiple choices where the respondent chooses one. Each poll question can have its own specific start and end date (the polling period). If not specified then a poll remains open indefinitely.
-2. Authenticated users can submit a response to any poll question during the polling period.
-3. A user can revisit a poll page to view his/her response, and can change it during the polling period.
-4. No responses or change to a response are allowed after a poll's end date.
-5. Poll questions are not visible before a poll's starting date.
-6. Anyone can view the results of a poll question at any time after the starting date, but only authorized users can vote for a poll. 
-7. Voting may be restricted to people with a KU login.
-8. The application will be portable with a simple installation procedure.
+1. Flexible Polling Periods: Each poll question can have unique start and end dates, or remain open indefinitely.
+2. Authenticated Responses: Users can submit responses during the active polling period and revisit to modify their answers if necessary.
+3. Response Locking: No further changes are allowed after a poll’s end date.
+4. Visibility Control: Poll questions are hidden before their start date and remain viewable afterward.
+5. Results Accessibility: Poll results are accessible to all after the start date, but only authenticated users can participate.
+6. KU Login Integration: Voting may be restricted to those with KU credentials.
+7. Portability: The application will be easily portable with a straightforward installation process.
 
 ## Optional Features For Staged Release
 
 These features will not be in the initial release, but may be added to future releases.
 
-1. Any authorized person can create poll or survey questions with multiple choices and a specified start and end date (the polling period). These date are optional; if not specified then a poll remains open indefinitely.
-2. Other poll item formats, such as linear scale (e.g. 1-5), ability to select multiple responses, or short answer poll questions.
-3. Use OAuth for authentication as an alternative to username and password.
+1. Expanded Poll Creation: Authorized users can create polls with multiple formats and optional polling periods.
+2. Additional Poll Formats: Future versions may include formats like linear scales, multiple responses, or short answers.
+3. OAuth Integration: Implementing OAuth as an alternative authentication method.
 
 ## Features Not To Be Implemented
 
-1. Limiting responses based on IP address or a list of allowed usernames or email addresses.
-2. User interface for adding "users" with username and password. The framework provides two mechanisms for this:
-   - admin interface to add users and passwords
-   - a data import function that can import user data from a JSON or CSV file
+1. IP-based or Username-specific Response Limiting: Responses will not be limited by IP address or specific usernames/email addresses.
+2. Custom User Interface for User Management: The system will rely on existing frameworks for adding users through an admin interface or data import functions.
 
 
 ## References
