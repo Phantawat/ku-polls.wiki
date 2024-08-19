@@ -5,17 +5,15 @@ Revised: 18 Aug 2024
 
 ## Statement of Work
 
-The project will produce a web application for conducting polls and surveys that satisfies 
-the requirements as specified in [[Requirements]].  The application will be written in Python and runnable
-on Windows, Linux, or MacOS hosts containing the required software.
+The project aims to develop a web application for conducting polls and surveys tailored to the needs of the KU community, as outlined in the [[Requirements]]. The application will be developed in Python and will be compatible with Windows, Linux, and macOS environments.
 
 ## Development Process
 
-Development will use an iterative process with 4 iterations. Each iteration has a length of one week starting on Monday and ending on Sunday.
+The development will follow an iterative approach, consisting of four one-week iterations. Each iteration begins on Monday and concludes on Sunday, allowing for regular review and adjustment of the project's progress.
 
 ## Project Documents
 
-Project documents and technical documents are stored in the project wiki on Github.
+All project-related documents, including technical specifications, are stored in the project wiki on GitHub. The key documents include:
 
 Project documents include:
 - [[Project Plan]]
@@ -25,27 +23,17 @@ Project documents include:
 - Summary of Retrospectives
 - Software design documents
 
-Tasks and other work for each iteration are recorded in a Github Project attached to the repository. The Github Project contains a Task Board for each iteration. 
-
-Github issue tracker is used to record defects and other issues. 
+Tasks and work items for each iteration are managed via a GitHub Project attached to the repository, which includes a Task Board for tracking progress. Defects and issues are recorded using the GitHub Issue Tracker.
 
 ## Workflow
 
-Each iteration starts on Monday and ends on Sunday. 
+Each iteration follows a structured workflow: 
 
-- At the start of each iteration, the Vision, Project Plan, and Requirements are reviewed and updated. 
-- A goal for the iteration and at least 1 milestone are defined and written in the Iteration Plan.
-- Major work for the iteration is defined and recorded in the Iteration Plan.
-- The application design is reviewed and revised (if needed) for new features to be added. 
-- The Iteration Plan, including the goal, milestone(s), and major work, is added to the wiki.
-- Tasks are defined and written in the Project Backlog on Github.
-- A Github *Task Board* for this iteration is created to track work in this iteration.
-- *Github Flow* is used to manage code. 
-  - For each iteration a new branch is created from `main` and work is committed to that branch.
-  - At the end of the iteration, after the work is tested a Pull Request is opened to initiate a final review.  
-  - When the work is satisfactory, the branch is merge into `main` and the Pull Request is closed. *Note: Github can do both of these in one click.*
-- Defects and other issues are recorded in a Github *Issue Tracker*.
-  - *Note: Github can automatically add Tasks to the issue tracker, too.*
+- Monday: Review and update the Vision, Project Plan, and Requirements. Define the iteration's goal and at least one milestone in the Iteration Plan.
+- Midweek: Review and revise the application design as needed for new features. Major work is outlined in the Iteration Plan and documented in the wiki.
+- Daily: Define tasks in the Project Backlog on GitHub and track them using the Task Board.
+- End of Week: Code is managed using GitHub Flow. A new branch is created from main at the start of the iteration, and work is committed to this branch. After testing, a Pull Request is opened for final review. Upon approval, the branch is merged into main.
+- Continuous: Defects and issues are logged in the GitHub Issue Tracker, with tasks automatically linked where applicable.
 
 ## Technology and Tools
 
