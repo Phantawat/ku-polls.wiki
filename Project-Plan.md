@@ -37,12 +37,11 @@ Each iteration follows a structured workflow:
 
 ## Technology and Tools
 
-- Programming Language: 'Python' 
-- Web framework: 'Django'
-- Source Code Management & Issue Tracking: 'GitHub'
-- Project Documentation: 'GitHub Wiki'
-- Task Management: 'GitHub Projects'
-- IDE: Visual Studio Code (VS Code) or 'PyCharm'
+* `Python` programming language to implement the application.
+* `Django` web framework.
+* `Github` for source code repository, issue tracking, and automatic testing.
+* `Github Wiki` for project documents.
+* `Github Project` for backlog, task planning, and task boards iteration work management.
 
 ## Timeline
 
