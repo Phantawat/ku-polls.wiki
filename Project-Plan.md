@@ -1,7 +1,7 @@
 # KU Polls Project Plan 
 
-Author:  Fatalai Jon    
-Revised: 18 Aug 2024
+Author:  Phantawat    
+Revised: 19 Aug 2024
 
 ## Statement of Work
 
