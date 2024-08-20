@@ -1,7 +1,7 @@
 # KU Polls Vision and Scope
 
-Author: James Brucker
-Revised: 17-8-2024
+Author:  Phantawat    
+Revised: 19 Aug 2024
 
 ## Background
 
