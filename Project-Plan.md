@@ -1,5 +1,3 @@
-# KU Polls Project Plan 
-
 Author:  Phantawat    
 Revised: 19 Aug 2024
 
