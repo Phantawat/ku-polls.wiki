@@ -1,5 +1,3 @@
-# Iteration 1 Plan
-
 ## Goal
 - Define the primary objective for this iteration. Example: "Develop the basic functionality for creating and participating in polls."
 
