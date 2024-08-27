@@ -1,5 +1,3 @@
-# KU Polls Requirements
-
 ## Functional Requirements
 1. The application should allow authenticated users to create polls or surveys with multiple-choice questions.
 2. Each poll or survey question should have its own start and end date (polling period). If not specified, the poll remains open indefinitely.
