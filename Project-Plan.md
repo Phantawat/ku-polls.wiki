@@ -55,10 +55,13 @@ Each iteration follows a structured workflow:
 |           | Externalize configuration data for security and portability using `python-decouple`. |
 |           | Automate running of unit tests and ensure tests are executed on code push to GitHub. |
 |           | Apply basic page styling using CSS. |
-|     3     | (To be defined) |
-|           | (To be defined) |
-|     4     | (To be defined) |
-|           | (To be defined) |
+|     3     | Add authentication to require users to log in before voting. |
+|           | Allow authenticated users to view and change their previous votes. |
+|           | Unauthenticated visitors can view polls and results, but cannot vote. |
+|     4     | Create data fixtures to initialize users and polls data. |
+|           | Ensure application is runnable on different operating systems. |
+|           | Create and test installation instructions. |
+|           | Review, document, and clean up all code. |
 
 
 ### Milestones
@@ -73,8 +76,9 @@ Each iteration follows a structured workflow:
 |           | Navigation links are improved, allowing access to any page without using the browser "back" button. |
 |           | Configuration parameters are externalized, and sensitive data is managed securely. |
 |           | Unit tests for `is_published` and `can_vote` methods are implemented and run automatically on GitHub. |
-|     3     | (To be defined) |
-|           | (To be defined) |
-|     4     | (To be defined) |
-|           | (To be defined) |
+|     3     | Revised domain class model that includes User and Votes owned by a User is recorded on the wiki. |
+|           | Username-password authentication works. |
+|           | Users are required to authenticate in order to vote. |
+|     4     | Application runs on platforms meeting the software requirements.|
+|           | Installation includes data to easily create initial user credentials and poll questions. |
 
