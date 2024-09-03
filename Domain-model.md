@@ -5,10 +5,10 @@ Domain Model for Iteration 3: User and Votes
 ![Iteration 3 Domain model](https://cdn.discordapp.com/attachments/541621725343907850/1280423616747540520/image.png?ex=66d806eb&is=66d6b56b&hm=1168a285a2554cb8751aa69134ae4413599d09139229e8340daf54a2cc18bf9c&)
 
 In Iteration 3 I added users (django.contrib.auth.models.User objects) and Votes.
-A *Vote* is a vote by a User for a Choice.
-Hence a *model* for Vote might be
+A `Vote` is a vote by a User for a Choice.
+Hence a `model` for Vote might be
 
-```
+```python
 from .models import Choice, Vote
 
 def votes(choice: Choice) -> int:
