@@ -5,3 +5,5 @@
 - [Project Plan](Project-Plan) - Describes the development process, timeline, and key milestones, guiding the implementation of the KU Polls project through its iterations.
 - [Iteration 1 Plan](Iteration-1-Plan) - Focused on setting up the initial structure of the KU Polls application, including creating basic models, views, and templates for managing polls and votes.
 - [Iteration 2 Plan](Iteration-2-Plan) -  Aimed at enhancing the application by adding an end date for polls, improving navigation, externalizing configuration for better security, and automating testing processes.
+- [Iteration 3 Plan](Iteration-3-Plan)
+- [Domain models](Domain-model)
