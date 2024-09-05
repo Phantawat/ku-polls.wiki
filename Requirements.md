@@ -16,6 +16,13 @@ Functional Requirements
 15. The application should allow users to navigate to the poll results directly from the poll index or detail page without submitting a vote.
 16. The system should redirect users attempting to access a poll that is not yet published to a generic error page or the polls index page.
 17. Poll creators should be able to mark a poll as "closed" manually, preventing further responses even before the end date.
+18. Users must authenticate (login) before submitting a vote or changing a vote for any poll.
+19. Each authenticated user can only submit one vote per poll.
+20. Users can change their vote during the polling period, and their new vote replaces the previous vote.
+21. When revisiting a poll they have already voted on, the user's previously selected choice will be pre-selected in the list of choices.
+22. After submitting a vote, the application will display a visual confirmation (e.g., “Your vote for [choice] has been recorded”) on the results page.
+23. The system must show “Login” or “Logout” links consistently on all pages, and these links should always appear in the same location for a cohesive user experience.
+The application must log important events, such as user login, logout, failed login attempts, and vote submissions, to ensure tracking and accountability.
 
 ## Non-functional Requirements
 1. The application should be implemented in Python.
