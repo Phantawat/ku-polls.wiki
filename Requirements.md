@@ -1,4 +1,4 @@
-Functional Requirements
+## Functional Requirements
 1. The application will have a facility to allow authenticated users to create polls or surveys with one or more multiple-choice questions.
 2. Each poll or survey question will have its specific beginning and end date (that is, polling period); if such dates are not specified, the poll stays open forever.
 3. The application should let any authenticated user submit their response to any of the poll questions during its defined polling period.
